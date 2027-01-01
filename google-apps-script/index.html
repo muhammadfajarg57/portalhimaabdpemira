@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Resmi PEMIRA Himpunan Mahasiswa Akuntansi Bisnis Digital — Politeknik Hasnur 2027/2028</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    html { font-family: "DM Sans", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif; scroll-behavior: smooth; background-color: #0B1E52; }
+    h1, h2, h3, h4, .font-heading { font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif; }
+    body { background-color: #0B1E52; color: #F8FAFC; overflow-x: hidden; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .preserve-3d { transform-style: preserve-3d; }
+    .pop-out-3d { transform: translateZ(36px); filter: drop-shadow(0 20px 26px rgba(4,12,38,0.55)); }
+    .glass-panel { background: linear-gradient(155deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.04) 100%); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.16); }
+    .glass-card-royal { background: linear-gradient(170deg, rgba(35,76,178,0.62) 0%, rgba(16,40,102,0.78) 100%); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(191,219,254,0.2); }
+    .glass-card-active { background: linear-gradient(165deg, rgba(44,92,208,0.82) 0%, rgba(20,50,128,0.92) 100%); border: 1px solid rgba(251,146,60,0.45); box-shadow: 0 28px 60px -15px rgba(3,10,34,0.72); }
+    .bg-royal-atmosphere { background: radial-gradient(ellipse 80% 45% at 50% 8%, rgba(56,114,232,0.32) 0%, rgba(11,30,82,0) 70%), radial-gradient(ellipse 65% 40% at 85% 42%, rgba(234,88,12,0.09) 0%, rgba(11,30,82,0) 65%), linear-gradient(180deg, #102B6D 0%, #15398E 28%, #102D74 62%, #0B1E52 100%); }
+    .tilt-card { transform: perspective(1000px) rotateX(0deg) rotateY(0deg); transition: transform 0.4s ease-out; transform-style: preserve-3d; will-change: transform; }
+    .parallax-layer { will-change: transform; }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    .animate-float { animation: floatSlow 5.5s ease-in-out infinite; }
+    .reveal-section { opacity: 0; transform: translateY(20px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal-section.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) { .animate-float { animation: none; } .parallax-layer { transform: none !important; } .reveal-section { opacity: 1; transform: none; } }
+    @media print { @page { size: legal; margin: 14mm; } body { background: #FFF !important; color: #0F172A !important; } .no-print { display: none !important; } }
+  </style>
+</head>
+<body class="bg-[#0B1E52] text-white antialiased">
+  <!-- Centered Official Institutional Logo Strip & Minimal Navigation -->
+  <header id="topNav" class="no-print fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-gradient-to-b from-[#07143A]/75 via-[#0B1E52]/35 to-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-2.5 pb-2 flex items-center justify-center relative">
+      <a href="#beranda" class="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-8 gap-y-2 pr-10 md:pr-0" aria-label="Logo resmi Politeknik Hasnur, Department of MBA, Himpunan Mahasiswa Akuntansi Bisnis Digital, dan Kabinet Triloka">
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <img src="/assets/logos/polihasnur.png" alt="Logo Politeknik Hasnur" class="h-9 sm:h-11 w-auto object-contain" />
+          <img src="/assets/logos/mba_wordmark.png" alt="Department of MBA - Management Business Accounting" class="h-6 sm:h-8 w-auto object-contain" />
+        </div>
+        <span aria-hidden="true" class="hidden sm:inline-block w-px h-8 bg-white/20"></span>
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <img src="/assets/logos/hima_abd.png" alt="Logo Himpunan Mahasiswa Akuntansi Bisnis Digital" class="h-9 sm:h-11 w-auto object-contain" />
+          <div class="flex flex-col leading-[1.15] text-left">
+            <span class="text-[10px] sm:text-xs font-normal text-white/95 whitespace-nowrap">Himpunan Mahasiswa</span>
+            <span class="text-[11px] sm:text-sm font-heading font-extrabold text-white whitespace-nowrap">Akuntansi Bisnis Digital</span>
+          </div>
+        </div>
+        <span aria-hidden="true" class="hidden sm:inline-block w-px h-8 bg-white/20"></span>
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <img src="/assets/logos/kabinet_triloka.png" alt="Logo Kabinet Triloka" class="h-10 sm:h-12 w-auto object-contain" />
+          <div class="flex flex-col leading-[1.08] text-left font-heading uppercase">
+            <span class="text-[11px] sm:text-sm font-extrabold text-white tracking-[0.06em] whitespace-nowrap">KABINET</span>
+            <span class="text-[11px] sm:text-sm font-extrabold text-white tracking-[0.06em] whitespace-nowrap">TRILOKA</span>
+          </div>
+        </div>
+      </a>
+      <button type="button" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="md:hidden absolute right-4 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-9 h-9 rounded-md border border-white/25 text-white">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <nav class="hidden md:flex items-center justify-center gap-7 border-t border-white/10 px-6 h-10 text-xs font-medium text-white/90">
+      <a href="#mandat" class="hover:text-[#FB923C] transition-colors">Sambutan</a>
+      <a href="#sistem" class="hover:text-[#FB923C] transition-colors">Sistem Pemilihan</a>
+      <a href="#jadwal" class="hover:text-[#FB923C] transition-colors">Jadwal</a>
+      <a href="#tata-cara" class="hover:text-[#FB923C] transition-colors">Tata Cara</a>
+      <a href="#faq" class="hover:text-[#FB923C] transition-colors">FAQ</a>
+      <a href="#formulir" class="bg-[#EA580C] hover:bg-[#C2410C] px-3.5 py-1 rounded-sm font-semibold text-white transition-colors">Daftar Paslon</a>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden bg-[#0B1E52]/95 backdrop-blur-md border-t border-white/10 px-5 py-4 flex flex-col gap-2 text-sm">
+      <a href="#mandat" class="py-2 text-white/90">Sambutan</a>
+      <a href="#sistem" class="py-2 text-white/90">Sistem Pemilihan</a>
+      <a href="#jadwal" class="py-2 text-white/90">Jadwal</a>
+      <a href="#tata-cara" class="py-2 text-white/90">Tata Cara</a>
+      <a href="#faq" class="py-2 text-white/90">FAQ</a>
+      <a href="#formulir" class="mt-1 py-2.5 text-center rounded-md bg-[#EA580C] font-semibold text-white">Daftar Paslon</a>
+    </div>
+  </header>
+
+  <main id="portalView">
+    <!-- HERO: Sunlit Royal Blue Parallax Architecture -->
+    <section id="beranda" class="no-print relative overflow-hidden pt-28 sm:pt-32 flex flex-col justify-between min-h-[600px] sm:min-h-[660px]" style="background:linear-gradient(180deg,#1E4B9E 0%,#3E77CF 28%,#6FA2E8 52%,#2959B0 78%,#102B6D 100%);">
+      <div id="heroLayerBack" aria-hidden="true" class="parallax-layer pointer-events-none absolute inset-0 z-0 overflow-hidden">
+        <div class="absolute -top-32 left-[8%] w-[400px] h-[700px] rotate-[28deg] opacity-30" style="background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(219,234,254,0));"></div>
+        <div class="absolute -top-28 right-[8%] w-[360px] h-[680px] -rotate-[24deg] opacity-25" style="background:linear-gradient(180deg,rgba(255,255,255,0.8),rgba(251,146,60,0));"></div>
+      </div>
+
+      <div id="heroLayerMid" class="parallax-layer relative z-20 max-w-4xl mx-auto px-5 sm:px-8 text-center pt-4 pb-2 sm:pb-4">
+        <h1 class="font-heading text-white leading-[1.12]">
+          <span class="block font-extrabold uppercase tracking-[0.18em]" style="font-size:clamp(3rem,8vw,5.4rem);text-shadow:0 10px 32px rgba(7,20,58,0.35);">PEMIRA</span>
+          <span class="block mt-1 font-extrabold text-[#FB923C]" style="font-size:clamp(1.65rem,3.6vw,2.6rem);text-shadow:0 6px 20px rgba(7,20,58,0.3);">Pemilihan Raya</span>
+          <span class="block mt-1.5 font-bold text-white/95" style="font-size:clamp(1.05rem,2.1vw,1.5rem);">Ketua Umum dan Wakil Ketua Umum</span>
+        </h1>
+        <div class="mt-4 space-y-1">
+          <p class="font-heading text-base sm:text-xl font-bold text-white">Himpunan Mahasiswa Akuntansi Bisnis Digital</p>
+          <p class="text-xs sm:text-sm font-medium tracking-[0.16em] text-white/90 uppercase">Politeknik Hasnur — Periode 2027/2028</p>
+        </div>
+        <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <a href="#formulir" class="w-full sm:w-auto px-8 py-3.5 rounded-md bg-[#EA580C] hover:bg-[#C2410C] text-white text-sm font-semibold uppercase tracking-wider shadow-xl transition-colors">Mulai Pendaftaran</a>
+          <button type="button" onclick="openLampiranInfo()" class="w-full sm:w-auto px-7 py-3.5 rounded-md bg-[#0B1E52]/40 hover:bg-[#0B1E52]/65 border border-white/35 text-white text-sm font-semibold transition-colors">Unduh Lampiran I s.d. V</button>
+        </div>
+      </div>
+
+      <div id="heroLayerFront" class="parallax-layer relative z-10 w-full -mt-6 sm:-mt-14 lg:-mt-20 -mb-10">
+        <svg viewBox="0 0 1440 360" fill="none" class="w-full h-auto block select-none">
+          <path d="M0 240 L180 182 L360 220 L540 190 L720 218 L920 184 L1140 212 L1320 172 L1440 206 L1440 360 L0 360 Z" fill="#2A4D96" opacity="0.55"/>
+          <path d="M0 246 Q360 222 720 240 T1440 232 L1440 360 L0 360 Z" fill="#102B6D"/>
+          <!-- Left classical colonnade -->
+          <g opacity="0.88">
+            <rect x="120" y="130" width="220" height="114" fill="#23448B"/>
+            <polygon points="108,130 230,86 352,130" fill="#4C74C0"/>
+            <rect x="142" y="136" width="16" height="106" fill="#C7DCFF" opacity="0.85"/>
+            <rect x="186" y="136" width="16" height="106" fill="#C7DCFF" opacity="0.85"/>
+            <rect x="230" y="136" width="16" height="106" fill="#C7DCFF" opacity="0.85"/>
+            <rect x="274" y="136" width="16" height="106" fill="#C7DCFF" opacity="0.85"/>
+            <rect x="312" y="136" width="16" height="106" fill="#C7DCFF" opacity="0.85"/>
+          </g>
+          <!-- Center Glass Ballot Podium -->
+          <g transform="translate(560,82)">
+            <rect x="20" y="168" width="280" height="22" rx="3" fill="#0B1E52" stroke="rgba(251,146,60,0.4)"/>
+            <polygon points="88,108 160,136 232,108 160,80" fill="#FFF" fill-opacity="0.78" stroke="#FFF"/>
+            <polygon points="88,108 160,136 160,192 88,164" fill="#BFDBFE" fill-opacity="0.52" stroke="#E0F2FE"/>
+            <polygon points="232,108 160,136 160,192 232,164" fill="#1D4ED8" fill-opacity="0.5" stroke="#BFDBFE"/>
+            <g class="animate-float" transform="translate(132,18) rotate(-7)">
+              <rect width="58" height="72" rx="4" fill="#FFF"/>
+              <circle cx="29" cy="46" r="10" fill="#EA580C"/>
+              <path d="M25 46L28 49L33.5 43" stroke="#FFF" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="absolute bottom-0 inset-x-0 h-28 bg-gradient-to-b from-transparent via-[#102B6D]/65 to-[#102B6D] z-20 pointer-events-none"></div>
+    </section>
+
+    <div class="bg-royal-atmosphere relative">
+      <!-- APA KATA KETUM (TERBUKA PENUH TANPA COLLAPSE) -->
+      <section id="mandat" class="no-print py-20 sm:py-28 scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-7 text-left">
+              <p class="text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-[#FB923C] mb-3">Apa Kata Ketum</p>
+              <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white leading-tight">Pesan dari Ketum</h2>
+              <div class="mt-5 space-y-4 text-sm sm:text-base text-[#E2E8F0] leading-[1.8]">
+                <p>Pepatah Belanda mengatakan, 'Leiden is lijden,' yang artinya memimpin adalah sebuah penderitaan. Karena terkadang kamu harus menahan rasa sakit di dada sendiri demi menjaga hati banyak orang. Pada akhirnya, ini bukan hanya sekadar jabatan, melainkan tentang besarnya tanggung jawab—karena di balik setiap keputusan ada harapan yang digantungkan dan amanah yang harus dijaga. Ini bukan lagi tentang siapa yang duduk di kursi tertinggi, melainkan tentang bagaimana cara manusia menghargai perasaan manusia.</p>
+                <p>Perlu kalian ketahui bahwa di balik segala badai dan lelahnya, rumah ini selalu layak untuk diperjuangkan. Maka, cintailah pilihanmu, cintailah HIMA ini dengan sepenuh hati. Sebab ketika sebuah amanah dijalankan dengan cinta, lelah tak lagi terasa sebagai beban, dan setiap langkah akan selalu menemukan kekuatannya dalam keikhlasan.</p>
+                <p>Mari kita sukseskan bersama pesta demokrasi ini dengan semangat sportivitas, integritas, dan rasa kekeluargaan yang erat.</p>
+              </div>
+              <div class="mt-7 pt-5 border-t border-white/15">
+                <a href="#formulir" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-white bg-[#EA580C] hover:bg-[#C2410C] rounded-md transition-colors whitespace-nowrap shrink-0">Daftar Paslon →</a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="tilt-card w-full max-w-[380px] rounded-2xl">
+                <div class="glass-card-active rounded-2xl overflow-hidden shadow-2xl">
+                  <div class="aspect-[4/5] w-full relative overflow-hidden bg-[#D8DCE1]">
+                    <img src="/assets/aistudio/image_66ca1bcf.png" alt="Foto Resmi Fitria Widnoarum, Ketua Umum Himpunan Mahasiswa Akuntansi Bisnis Digital Periode 2026/2027" class="w-full h-full object-cover object-[50%_65%] scale-[1.12] origin-[50%_65%]" />
+                    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#0B1E52]/65 via-[#0B1E52]/15 to-transparent"></div>
+                  </div>
+                  <div class="px-6 py-4 border-t border-white/15 bg-[#0B1E52]/65">
+                    <p class="font-heading text-base font-bold text-white">Fitria Widnoarum</p>
+                    <p class="text-xs text-[#CBD5E1] mt-0.5 leading-snug">Ketua Umum Himpunan Mahasiswa Akuntansi Bisnis Digital Periode 2026/2027</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-CARD POP-OUT CAROUSEL -->
+      <section id="sistem" class="no-print py-16 sm:py-24 scroll-mt-16 overflow-x-clip">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 pb-6" id="pillarGrid">
+            <div class="tilt-card pillar-card rounded-2xl glass-card-royal px-7 pt-24 pb-8 relative overflow-visible preserve-3d">
+              <div class="pop-out-3d absolute -top-14 left-4 w-28 h-28 rounded-2xl bg-gradient-to-br from-[#F97316] to-[#C2410C] border border-[#FED7AA]/60 flex items-center justify-center shadow-2xl"><i data-lucide="file-text" class="w-12 h-12 text-white"></i></div>
+              <span class="absolute top-6 right-6 font-heading text-sm font-bold text-white/75 tabular-nums">01</span>
+              <h3 class="font-heading text-xl font-bold text-white">Pendaftaran Online &amp; Berkas Fisik</h3>
+              <p class="mt-3 text-sm text-[#CBD5E1] leading-relaxed">Cukup diisi Calon Ketua Umum (Angkatan 2025) bersama Wakil (Angkatan 2026) — unggah 9 berkas wajib (6 PDF Lampiran I s.d. V &amp; Visi-Misi + 3 foto digital) &amp; 2 opsional, lalu serahkan berkas fisik kertas Legal beserta Lampiran VI ke Azkannisa Putri Ahmadina atau Siti Najuwa.</p>
+            </div>
+            <div class="tilt-card pillar-card rounded-2xl glass-card-active px-7 pt-24 pb-8 relative overflow-visible preserve-3d md:-mt-5">
+              <div class="pop-out-3d absolute -top-14 left-4 w-28 h-28 rounded-2xl bg-gradient-to-br from-[#3B82F6] to-[#0B1E52] border border-[#93C5FD]/60 flex items-center justify-center shadow-2xl"><i data-lucide="monitor-check" class="w-12 h-12 text-white"></i></div>
+              <span class="absolute top-6 right-6 font-heading text-sm font-bold text-[#FB923C] tabular-nums">02</span>
+              <h3 class="font-heading text-xl font-bold text-white">E-Voting On-Site</h3>
+              <p class="mt-3 text-sm text-[#CBD5E1] leading-relaxed">Pemungutan suara dilaksanakan secara on-site di Kampus 2 Politeknik Hasnur pada 26 Januari 2027 pukul 08.00–14.00 WITA menggunakan perangkat resmi yang tersinkronisasi real-time.</p>
+            </div>
+            <div class="tilt-card pillar-card rounded-2xl glass-card-royal px-7 pt-24 pb-8 relative overflow-visible preserve-3d">
+              <div class="pop-out-3d absolute -top-14 left-4 w-28 h-28 rounded-2xl bg-gradient-to-br from-[#F59E0B] to-[#B45309] border border-[#FDE68A]/60 flex items-center justify-center shadow-2xl"><i data-lucide="shield-check" class="w-12 h-12 text-white"></i></div>
+              <span class="absolute top-6 right-6 font-heading text-sm font-bold text-white/75 tabular-nums">03</span>
+              <h3 class="font-heading text-xl font-bold text-white">Pengawasan &amp; Audit</h3>
+              <p class="mt-3 text-sm text-[#CBD5E1] leading-relaxed">Diawasi langsung Pembina (Muhammad Rizalun Nashoha, S.E., M.E.) serta Dewan Pengawas Dosen (Dhiyaa Meuthia Faiqah Erba, M.E. &amp; Malem Pagi Sembiring, S.E., M.Ak.) bersama 4 saksi resmi.</p>
+            </div>
+          </div>
+          <div class="mt-8 flex items-center justify-between gap-4 max-w-4xl mx-auto">
+            <button type="button" onclick="rotatePillars(-1)" class="px-6 py-2.5 rounded-sm bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs sm:text-sm font-semibold">‹ Sebelumnya</button>
+            <div class="hidden sm:flex items-center gap-2 flex-1 max-w-[180px]" id="pillarDots">
+              <span class="h-[3px] flex-1 bg-white/30 rounded-full"></span>
+              <span class="h-[3px] flex-1 bg-white rounded-full"></span>
+              <span class="h-[3px] flex-1 bg-white/30 rounded-full"></span>
+            </div>
+            <button type="button" onclick="rotatePillars(1)" class="px-6 py-2.5 rounded-sm bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs sm:text-sm font-semibold">Berikutnya ›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- JADWAL & COUNTDOWN (TANPA reveal-section AGAR TAMPIL INSTAN) -->
+      <section id="jadwal" class="no-print py-20 sm:py-24 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="text-center max-w-3xl mx-auto">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#93C5FD] mb-3">Agenda Resmi · Januari 2027</p>
+            <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white">Jadwal &amp; Tahapan Pemira</h2>
+            <div class="mt-8 inline-grid grid-cols-4 divide-x divide-white/15 border border-white/15 bg-[#0B1E52]/55 rounded-xl overflow-hidden">
+              <div class="px-4 sm:px-7 py-3.5 text-center"><p id="cdD" class="font-heading text-2xl sm:text-3xl font-extrabold tabular-nums">00</p><p class="text-[10px] uppercase tracking-wider text-[#93C5FD] mt-1">Hari</p></div>
+              <div class="px-4 sm:px-7 py-3.5 text-center"><p id="cdH" class="font-heading text-2xl sm:text-3xl font-extrabold tabular-nums">00</p><p class="text-[10px] uppercase tracking-wider text-[#93C5FD] mt-1">Jam</p></div>
+              <div class="px-4 sm:px-7 py-3.5 text-center"><p id="cdM" class="font-heading text-2xl sm:text-3xl font-extrabold tabular-nums">00</p><p class="text-[10px] uppercase tracking-wider text-[#93C5FD] mt-1">Menit</p></div>
+              <div class="px-4 sm:px-7 py-3.5 text-center"><p id="cdS" class="font-heading text-2xl sm:text-3xl font-extrabold tabular-nums">00</p><p class="text-[10px] uppercase tracking-wider text-[#93C5FD] mt-1">Detik</p></div>
+            </div>
+          </div>
+          <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5 glass-panel rounded-2xl p-6">
+              <p id="evDate" class="text-xs font-semibold text-[#FB923C] tabular-nums pb-3 border-b border-white/15"></p>
+              <div id="evDetailBox" class="mt-4"></div>
+            </div>
+            <div class="lg:col-span-7 tilt-card glass-card-royal rounded-2xl p-6 sm:p-8 shadow-2xl">
+              <div class="flex justify-between items-center pb-4 mb-4 border-b border-white/15">
+                <h3 class="font-heading text-xl font-bold text-white">Januari 2027</h3>
+                <span class="text-xs font-semibold text-[#FB923C]">WITA</span>
+              </div>
+              <div class="grid grid-cols-7 gap-1 text-center text-xs font-semibold text-[#93C5FD] mb-2"><div>Sen</div><div>Sel</div><div>Rab</div><div>Kam</div><div>Jum</div><div>Sab</div><div>Min</div></div>
+              <div id="calendarGrid" class="grid grid-cols-7 gap-1.5 text-center"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TATA CARA -->
+      <section id="tata-cara" class="no-print py-20 scroll-mt-16 border-t border-white/10">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#FB923C] mb-2">Prosedur Resmi</p>
+            <h2 class="font-heading text-3xl font-bold text-white mb-6">Tata Cara Pendaftaran</h2>
+            <ol class="space-y-4 text-sm text-[#CBD5E1]">
+              <li><strong class="text-[#FB923C] tabular-nums mr-2">01</strong>Unduh &amp; cetak Lampiran I s.d. V (kertas ukuran Legal, isi rapi tinta hitam tanpa perlu diketik ulang).</li>
+              <li><strong class="text-[#FB923C] tabular-nums mr-2">02</strong>WAJIB bubuhkan materai fisik/tempel Rp10.000 (TIDAK diperbolehkan e-materai) &amp; tanda tangan basah kedua calon.</li>
+              <li><strong class="text-[#FB923C] tabular-nums mr-2">03</strong>Isi formulir online &amp; unggah 11 berkas (9 Wajib + 2 Opsional). Pasfoto cukup diunggah digital, tidak perlu dicetak fisik.</li>
+              <li><strong class="text-[#FB923C] tabular-nums mr-2">04</strong>Serahkan berkas fisik asli (Lampiran I s.d. V &amp; Naskah Visi-Misi maks. 2 lembar Legal) beserta lembar checklist Lampiran VI kepada Azkannisa Putri Ahmadina atau Siti Najuwa paling lambat 7 Jan 2027 pukul 16.00 WITA.</li>
+            </ol>
+          </div>
+          <div class="tilt-card glass-card-active rounded-2xl p-6 text-white">
+            <p class="text-xs uppercase tracking-widest text-[#93C5FD]">Format Registrasi</p>
+            <p class="font-heading text-2xl font-extrabold text-white tracking-wider tabular-nums mt-2">PEMIRA-2027-001</p>
+            <p class="text-xs text-[#CBD5E1] mt-2">Diterbitkan otomatis setelah formulir online &amp; 11 berkas persyaratan (9 Wajib + 2 Opsional) berhasil diunggah ke Google Drive panitia.</p>
+            <dl class="mt-4 pt-4 border-t border-white/15 space-y-2 text-xs">
+              <div class="flex justify-between gap-3"><dt class="text-[#93C5FD]">Status Berkas</dt><dd class="font-semibold text-white">9 Wajib + 2 Opsional</dd></div>
+              <div class="flex justify-between gap-3"><dt class="text-[#93C5FD]">Batas Fisik</dt><dd class="font-semibold text-[#FB923C]">7 Jan 2027 · 16.00 WITA</dd></div>
+              <div class="flex justify-between gap-3"><dt class="text-[#93C5FD] shrink-0">Penerima</dt><dd class="font-semibold text-white text-right">Azkannisa Putri Ahmadina &amp; Siti Najuwa</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULIR MULTI-STEP (CRISP WHITE PAPER SHEET) -->
+      <section id="formulir" class="py-16 sm:py-24 scroll-mt-16 border-t border-white/10">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#FB923C] mb-2">Pendaftaran Daring</p>
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Formulir Pendaftaran Paslon</h2>
+          </div>
+          <div class="bg-white text-[#0F172A] border border-slate-200 rounded-2xl shadow-2xl p-6 sm:p-10">
+            <div class="no-print mb-8">
+              <div class="flex justify-between text-xs font-bold mb-2 text-[#0B1E52]"><span id="stepLabel">Langkah 1 dari 4</span><span class="text-[#163A8C]">Draft otomatis</span></div>
+              <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden"><div id="progressBar" class="h-full rounded-full transition-all duration-300" style="width:25%;background:linear-gradient(90deg,#0B1E52,#EA580C);"></div></div>
+              <div id="stepTabs" class="grid grid-cols-4 gap-2 mt-4"></div>
+            </div>
+            <div id="formErrorBanner" class="hidden mb-5 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700 font-medium"></div>
+            <div id="stepContent"></div>
+            <div id="loadingBox" class="hidden mt-5 rounded-lg border border-[#FED7AA] bg-[#FFF7ED] px-5 py-4 text-sm font-semibold text-[#EA580C]">Sedang mengunggah berkas ke Google Drive...</div>
+            <div class="no-print mt-8 pt-6 border-t border-slate-200 flex flex-col-reverse sm:flex-row justify-between gap-3">
+              <button type="button" id="btnPrev" onclick="prevStep()" class="px-6 py-3 rounded-md bg-slate-100 border border-slate-200 text-sm font-semibold text-[#0F172A]">Sebelumnya</button>
+              <button type="button" id="btnNext" onclick="nextStep()" class="px-7 py-3 rounded-md bg-[#0B1E52] hover:bg-[#14368A] text-white text-sm font-semibold">Lanjut</button>
+              <button type="button" id="btnSubmit" onclick="submitRegistration()" class="hidden px-8 py-3 rounded-md bg-[#EA580C] hover:bg-[#C2410C] text-white text-sm font-semibold">Kirim Pendaftaran</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="no-print py-20 scroll-mt-16">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8">
+          <div class="text-center mb-10">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#FB923C] mb-2">Pertanyaan Umum</p>
+            <h2 class="font-heading text-3xl font-bold text-white">Informasi Seputar Pemira</h2>
+          </div>
+          <div id="faqList" class="glass-panel rounded-2xl px-6 sm:px-10 py-3 divide-y divide-white/12"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Inline Info Modal for Lampiran I s.d. V -->
+  <div id="lampiranModal" class="hidden fixed inset-0 z-50 bg-[#061233]/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="glass-card-active rounded-2xl max-w-md w-full p-6 text-white shadow-2xl">
+      <h3 class="font-heading text-xl font-bold">Template Lampiran I s.d. V</h3>
+      <p class="mt-2.5 text-sm text-[#E2E8F0] leading-relaxed">Ganti tombol ini dengan tautan folder Google Drive resmi template Lampiran I s.d. V siap cetak (kertas Legal) milik panitia agar mahasiswa dapat langsung mengunduhnya.</p>
+      <div class="mt-5 flex justify-end">
+        <button type="button" onclick="document.getElementById('lampiranModal').classList.add('hidden')" class="px-5 py-2 text-xs font-semibold uppercase tracking-wider bg-[#EA580C] hover:bg-[#C2410C] rounded-md">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Receipt Screen -->
+  <section id="receiptView" class="hidden max-w-3xl mx-auto px-5 pt-40 pb-24">
+    <div class="bg-white text-[#0F172A] border border-slate-200 rounded-2xl shadow-2xl p-6 sm:p-10 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#EA580C] mb-1">Tanda Terima Resmi</p>
+      <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#0B1E52]">Pendaftaran Berhasil Diterima</h2>
+      <p class="text-xs text-slate-500 mt-1">PEMIRA Himpunan Mahasiswa Akuntansi Bisnis Digital · Politeknik Hasnur 2027/2028</p>
+      <div class="my-6 rounded-xl border border-[#BFDBFE] bg-[#EFF6FF] p-5">
+        <p class="text-xs font-bold uppercase text-[#163A8C]">Nomor Registrasi</p>
+        <p id="rRegCode" class="font-heading text-3xl font-extrabold text-[#0B1E52] tabular-nums mt-1"></p>
+        <p id="rTime" class="text-xs text-slate-500 mt-2"></p>
+      </div>
+      <p id="rPair" class="text-sm font-bold text-[#0F172A]"></p>
+      <p id="rFiles" class="text-xs font-semibold text-[#0B1E52] mt-1 tabular-nums"></p>
+      <div id="rDriveBox" class="hidden no-print mt-5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3.5 text-left flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">Berkas Tersimpan di Google Drive</p>
+          <p class="text-xs text-emerald-700">Seluruh file pendaftaran berhasil diunggah.</p>
+        </div>
+        <a id="rDriveLink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-md bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold whitespace-nowrap">Buka Folder Drive</a>
+      </div>
+      <p class="text-xs text-slate-600 mt-4 leading-relaxed">Serahkan berkas fisik asli kepada <strong>Azkannisa Putri Ahmadina atau Siti Najuwa</strong> paling lambat <strong class="text-[#EA580C]">7 Januari 2027 pukul 16.00 WITA</strong>.</p>
+      <div class="no-print mt-7 space-y-4">
+        <button type="button" onclick="window.print()" class="w-full py-3.5 rounded-md bg-[#0B1E52] hover:bg-[#14368A] text-white text-sm font-semibold">Cetak Bukti Pendaftaran</button>
+        <div class="rounded-xl border border-[#FED7AA] bg-[#FFF7ED] p-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#EA580C] mb-2.5">Konfirmasi via WhatsApp Sekarang (HR HIMA ABD)</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a id="rWaAzkannisa" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-md bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs font-semibold flex flex-col items-center gap-0.5"><span>HR HIMA ABD – Azkannisa Putri Ahmadina</span><span class="text-[11px] font-medium opacity-90 tabular-nums">+62 895-0470-2279</span></a>
+            <a id="rWaNajuwa" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-md bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs font-semibold flex flex-col items-center gap-0.5"><span>HR HIMA ABD – Siti Najuwa</span><span class="text-[11px] font-medium opacity-90 tabular-nums">+62 822-5369-2979</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="no-print bg-[#07143A] border-t border-white/10 text-white py-10 px-5 text-center text-xs text-[#94A3B8]">
+    <p class="font-medium text-white/90">PEMIRA Himpunan Mahasiswa Akuntansi Bisnis Digital · Kampus 2 Politeknik Hasnur — Periode 2027/2028</p>
+    <p class="mt-2">Pembina: Muhammad Rizalun Nashoha, S.E., M.E. · Ketua Pelaksana: Fitria Widnoarum · Sekretaris: Sari'ah</p>
+    <div class="mt-3 flex flex-wrap items-center justify-center gap-2.5">
+      <a href="https://wa.me/6289504702279" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-md border border-white/15 bg-white/5 hover:bg-[#EA580C] hover:border-[#EA580C] px-3 py-1.5 text-white transition-colors"><span><strong>HR HIMA ABD – Azkannisa Putri Ahmadina</strong></span><span class="tabular-nums text-[#93C5FD]">+62 895-0470-2279</span></a>
+      <a href="https://wa.me/6282253692979" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-md border border-white/15 bg-white/5 hover:bg-[#EA580C] hover:border-[#EA580C] px-3 py-1.5 text-white transition-colors"><span><strong>HR HIMA ABD – Siti Najuwa</strong></span><span class="tabular-nums text-[#93C5FD]">+62 822-5369-2979</span></a>
+    </div>
+    <p class="mt-3 text-[11px] text-[#94A3B8]/85">SK Direktur Politeknik Hasnur No. 009/PHS-SK/DIR/II/2026 · Administrasi / Penerima Berkas (Azkannisa Putri Ahmadina &amp; Siti Najuwa) · Tim Media / PDD (Mayla Maulida, Rafika Azizah, &amp; Salsabil Salwa) · Tim IT / E-Voting (Muhammad Fajar &amp; Robbi Fatqu Rahman) · Perlengkapan &amp; Humas (Hadi Saputra &amp; Gadis Nahmuziah) · MC Acara Debat (Muhammad Satria) · Dewan Pengawas Dosen (Dhiyaa Meuthia Faiqah Erba, M.E. &amp; Malem Pagi Sembiring, S.E., M.Ak.)</p>
+    <p class="mt-3">© 2027/2028 Himpunan Mahasiswa Akuntansi Bisnis Digital — Politeknik Hasnur</p>
+  </footer>
+
+  <script>
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzSYt5eG4jbWeoMZ9WxOTKIMbDImr8WQofqySWCaF5FymEg5iALo7rSCAH1gfPCCnlM/exec";
+    const TEMP_SKIP_VALIDATION = true; // SEMENTARA: ubah ke false sebelum rilis resmi
+    const WA_AZKANNISA = "6289504702279";
+    const WA_NAJUWA = "6282253692979";
+    const DRAFT_KEY = "pemira_hima_abd_2026_draft_v2";
+    const DEFAULT_PRODI = "D4 Akuntansi Bisnis Digital";
+    const STEP_NAMES = ["Calon Ketua", "Calon Wakil", "11 Dokumen", "Review & Kirim"];
+    const EVENTS = [
+      { id:"sos", days:[1], date:"1 Januari 2027", title:"Sosialisasi Pemira", desc:"Sosialisasi menyeluruh untuk Angkatan 2024, 2025, 2026 & Dosen terkait alur dan aturan main Pemilihan Raya.", time:"Menyesuaikan jadwal kelas / grup resmi", pic:"Ketua Pelaksana (Fitria Widnoarum)" },
+      { id:"reg", days:[2,3,4,5,6,7], date:"1–7 Januari 2027", title:"Pendaftaran & Upload Berkas", desc:"Pengisian formulir online melalui website ini serta penyerahan berkas fisik asli (Lampiran I s.d. V bermaterai fisik Rp10.000 & Naskah Visi-Misi) beserta Lampiran VI kepada Azkannisa Putri Ahmadina atau Siti Najuwa.", time:"Web: 23.59 WITA · Fisik: 16.00 WITA (7 Jan 2027)", pic:"Tim Administrasi (Azkannisa Putri Ahmadina & Siti Najuwa)" },
+      { id:"ver", days:[8], date:"8 Januari 2027", title:"Pengumuman & Penetapan Nomor Urut Paslon", desc:"Verifikasi final kelengkapan syarat, penetapan resmi pasangan calon, dan pengundian nomor urut.", time:"Pukul 10.00 WITA", pic:"Panitia, Pembina (Muhammad Rizalun Nashoha, S.E., M.E.) & Dewan Pengawas Dosen (Dhiyaa Meuthia Faiqah Erba, M.E. & Malem Pagi Sembiring, S.E., M.Ak.)" },
+      { id:"kam", days:[9,10,11,12,13,14,15,16,17,18,19,21,22,23,24], date:"8–24 Januari 2027", title:"Masa Kampanye & Masa Tenang", desc:"Penyampaian visi, misi, dan program kerja unggulan secara santun bersama dukungan Tim Media / PDD (Mayla Maulida, Rafika Azizah, & Salsabil Salwa) serta Perlengkapan & Humas (Hadi Saputra & Gadis Nahmuziah).", time:"Sesuai pedoman kampanye sehat", pic:"Panitia Pengawas Kampanye" },
+      { id:"sim", days:[20], date:"20 Januari 2027", title:"Deadline Simulasi Sistem E-Voting", desc:"Uji coba penuh perangkat bilik suara kampus dan sinkronisasi real-time ke panel pengawas dosen.", time:"Pukul 16.00 WITA", pic:"Tim IT / E-Voting (Muhammad Fajar & Robbi Fatqu Rahman)" },
+      { id:"deb", days:[25], date:"25 Januari 2027", title:"Debat Visi-Misi On-Site di Kelas", desc:"Forum pemaparan program kerja dan tanya jawab terbuka antar pasangan calon secara langsung di kampus.", time:"Sesuai jadwal kelas / undangan resmi", pic:"MC Acara Debat (Muhammad Satria)" },
+      { id:"evote", days:[26], date:"26 Januari 2027", title:"Hari H E-Voting Pemira", desc:"Tempat: Kampus 2 Politeknik Hasnur", time:"26 Januari 2027 | 08.00 – 14.00 WITA", pic:"Panitia & Dewan Pengawas Dosen (Dhiyaa Meuthia Faiqah Erba, M.E. & Malem Pagi Sembiring, S.E., M.Ak.)" }
+    ];
+    const FAQS = [
+      ["Siapa saja yang boleh mencalonkan diri?", "Calon Ketua Umum wajib berasal dari Angkatan 2025 dan Calon Wakil Ketua Umum wajib berasal dari Angkatan 2026, serta keduanya merupakan mahasiswa aktif Program Studi D4 Akuntansi Bisnis Digital Politeknik Hasnur."],
+      ["Apakah jumlah pasangan calon dibatasi?", "Tidak. Pendaftaran terbuka bagi berapapun pasangan calon yang memenuhi seluruh persyaratan administrasi dan ketentuan yang ditetapkan panitia."],
+      ["Siapa yang wajib mengisi formulir pendaftaran online?", "Cukup 1 perwakilan, yaitu Calon Ketua Umum saja, dengan tetap melengkapi data diri dan mengunggah berkas lengkap milik kedua calon (Ketua dan Wakil) dalam satu kali pengiriman."],
+      ["Apa maksud pendaftaran online & berkas fisik?", "Pasangan calon wajib mengunggah seluruh berkas digital melalui website ini sekaligus menyerahkan berkas cetak aslinya secara langsung kepada panitia penerima berkas."],
+      ["Ukuran kertas apa yang digunakan untuk berkas fisik Lampiran I s.d. V?", "Seluruh dokumen cetak fisik (Lampiran I s.d. V, Naskah Visi-Misi, dan lembar checklist Lampiran VI) dicetak menggunakan kertas ukuran Legal. Pasfoto tidak perlu dicetak fisik, cukup diunggah dalam format digital di website ini."],
+      ["Foto apa saja yang wajib diunggah?", "Wajib mengunggah 3 file foto terpisah: 1 pasfoto formal Calon Ketua Umum, 1 pasfoto formal Calon Wakil Ketua Umum, dan 1 foto bersama pasangan calon dalam satu frame untuk kebutuhan e-voting dan publikasi resmi PDD."],
+      ["Apakah boleh menggunakan e-materai pada Surat Kesediaan dan Pakta Integritas?", "Tidak boleh. Lampiran II (Surat Pernyataan Kesediaan) dan Lampiran III (Pakta Integritas) WAJIB menggunakan materai fisik/tempel Rp10.000 (TIDAK diperbolehkan e-materai / materai elektronik), dan tanda tangan basah wajib mengenai sebagian area materai."],
+      ["Kapan batas akhir pendaftaran dan ke mana berkas fisik diserahkan?", "Formulir online ditutup pada 7 Januari 2027 pukul 23.59 WITA, sedangkan berkas fisik asli (Lampiran I s.d. V, Naskah Visi-Misi maks. 2 lembar, dan Lampiran VI) wajib diserahkan kepada Azkannisa Putri Ahmadina atau Siti Najuwa paling lambat 7 Januari 2027 pukul 16.00 WITA."],
+      ["Bagaimana jika ada berkas yang kurang saat dicek panitia?", "Calon wajib segera melengkapi dan memperbaiki berkas yang kurang tersebut sebelum batas waktu penutupan pendaftaran pada 7 Januari 2027."],
+      ["Bagaimana sistem pemungutan suara dan siapa yang wajib memilih?", "Pemungutan suara dilaksanakan secara E-Voting di Kampus 2 Politeknik Hasnur pada 26 Januari 2027 pukul 08.00–14.00 WITA. Seluruh mahasiswa Angkatan 2024 (demisioner/panitia) tetap wajib memilih dan bersikap netral, bersama mahasiswa Angkatan 2025 dan 2026 yang tidak mencalonkan diri."]
+    ];
+    const DOC_GROUPS = [
+      { id:"dokumen_wajib", title:"A. Dokumen Wajib (PDF)", subtitle:"Unggah 6 dokumen resmi dalam format PDF (maks. 5 MB per file)." },
+      { id:"foto_wajib", title:"B. Foto Digital Wajib (JPG/PNG)", subtitle:"Pasfoto tidak perlu dicetak fisik, cukup diunggah dalam format digital di website ini." },
+      { id:"opsional", title:"C. Dokumen Opsional (Boleh Dikosongkan)", subtitle:"Kolom berikut tidak wajib diisi dan tidak menghambat pengiriman formulir." }
+    ];
+    const DOC_SLOTS = [
+      { id:"lampiran_1", num:1, group:"dokumen_wajib", title:"Lampiran I – Formulir Pendaftaran Pasangan Calon", desc:"1 file PDF berisi data Calon Ketua Umum & Calon Wakil Ketua Umum.", shortName:"Lampiran_I_Formulir_Pendaftaran", required:true, accept:".pdf", exts:["pdf"], extLabel:"PDF" },
+      { id:"lampiran_2", num:2, group:"dokumen_wajib", title:"Lampiran II – Surat Pernyataan Kesediaan Pasangan Calon", desc:"1 file PDF, sudah ditandatangani berdua di atas materai fisik/tempel Rp10.000 (tidak diperbolehkan e-materai).", shortName:"Lampiran_II_Surat_Kesediaan", required:true, accept:".pdf", exts:["pdf"], extLabel:"PDF" },
+      { id:"lampiran_3", num:3, group:"dokumen_wajib", title:"Lampiran III – Pakta Integritas Pasangan Calon", desc:"1 file PDF, sudah ditandatangani berdua di atas materai fisik/tempel Rp10.000 (tidak diperbolehkan e-materai).", shortName:"Lampiran_III_Pakta_Integritas", required:true, accept:".pdf", exts:["pdf"], extLabel:"PDF" },
+      { id:"lampiran_4", num:4, group:"dokumen_wajib", title:"Lampiran IV – Surat Pernyataan Tidak Sedang Menjalani Sanksi Akademik / Organisasi (Calon Ketua Umum)", desc:"1 file PDF khusus Calon Ketua Umum.", shortName:"Lampiran_IV_Bebas_Sanksi_Ketua", required:true, accept:".pdf", exts:["pdf"], extLabel:"PDF" },
+      { id:"lampiran_5", num:5, group:"dokumen_wajib", title:"Lampiran V – Surat Pernyataan Tidak Sedang Menjalani Sanksi Akademik / Organisasi (Calon Wakil Ketua Umum)", desc:"1 file PDF khusus Calon Wakil Ketua Umum.", shortName:"Lampiran_V_Bebas_Sanksi_Wakil", required:true, accept:".pdf", exts:["pdf"], extLabel:"PDF" },
+      { id:"visi_misi", num:6, group:"dokumen_wajib", title:"Naskah Visi, Misi, dan Program Kerja Unggulan", desc:"1 file PDF, maksimal 2 lembar kertas Legal.", shortName:"Naskah_Visi_Misi_Proker", required:true, accept:".pdf", exts:["pdf"], extLabel:"PDF" },
+      { id:"pasfoto_ketua", num:7, group:"foto_wajib", title:"Pasfoto Formal Calon Ketua Umum", desc:"1 foto satuan, latar polos/rapi.", shortName:"Pasfoto_Formal_Ketua", required:true, accept:".jpg,.jpeg,.png", exts:["jpg","jpeg","png"], extLabel:"JPG / JPEG / PNG" },
+      { id:"pasfoto_wakil", num:8, group:"foto_wajib", title:"Pasfoto Formal Calon Wakil Ketua Umum", desc:"1 foto satuan, latar polos/rapi.", shortName:"Pasfoto_Formal_Wakil", required:true, accept:".jpg,.jpeg,.png", exts:["jpg","jpeg","png"], extLabel:"JPG / JPEG / PNG" },
+      { id:"foto_berpasangan", num:9, group:"foto_wajib", title:"Foto Bersama Pasangan Calon", desc:"1 foto berdua dalam satu frame, untuk kebutuhan e-voting dan publikasi resmi PDD.", shortName:"Foto_Berpasangan_Paslon", required:true, accept:".jpg,.jpeg,.png", exts:["jpg","jpeg","png"], extLabel:"JPG / JPEG / PNG" },
+      { id:"ktm_aktif", num:10, group:"opsional", title:"Scan / Foto KTM Aktif", desc:"Opsional — bagi yang sudah memiliki; mahasiswa Angkatan 2026 yang belum memiliki KTM boleh mengosongkan kolom ini.", shortName:"Scan_KTM_Aktif", required:false, accept:".pdf,.jpg,.jpeg,.png", exts:["pdf","jpg","jpeg","png"], extLabel:"PDF / JPG / PNG" },
+      { id:"sertifikat_org", num:11, group:"opsional", title:"Surat Keterangan / Sertifikat Pengalaman Organisasi", desc:"Opsional — jika ada; boleh dikosongkan jika tidak memiliki.", shortName:"Sertifikat_Pengalaman_Organisasi", required:false, accept:".pdf,.jpg,.jpeg,.png", exts:["pdf","jpg","jpeg","png"], extLabel:"PDF / JPG / PNG" }
+    ];
+    const emptyCand = () => ({ namaLengkap:"", namaPanggilan:"", nim:"", programStudi:DEFAULT_PRODI, semesterKelas:"", tempatTanggalLahir:"", jenisKelamin:"", agama:"", alamatDomisili:"", noWhatsApp:"", emailAktif:"", ipkTerakhir:"", riwayatOrganisasi:"" });
+    const state = { step:1, ketua:emptyCand(), wakil:emptyCand(), files:{}, errors:{}, fileErrors:{}, agreed:false, agreeError:"", activeEventId:"evote" };
+    let activePillar = 1;
+
+    function openLampiranInfo() { document.getElementById("lampiranModal").classList.remove("hidden"); }
+    function esc(s) { return String(s||"").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m])); }
+    function formatBytes(b) { return b < 1048576 ? Math.round(b/1024)+" KB" : (b/1048576).toFixed(2)+" MB"; }
+    function saveDraft() { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ ketua:state.ketua, wakil:state.wakil })); } catch(e){} }
+    function loadDraft() { try { const d = JSON.parse(localStorage.getItem(DRAFT_KEY)||"null"); if(d){ Object.assign(state.ketua, d.ketua||{}); Object.assign(state.wakil, d.wakil||{}); } } catch(e){} }
+
+    function updateCountdown() {
+      const diff = Math.max(0, new Date("2027-01-26T08:00:00+08:00").getTime() - Date.now());
+      document.getElementById("cdD").textContent = String(Math.floor(diff/86400000)).padStart(2,"0");
+      document.getElementById("cdH").textContent = String(Math.floor((diff/3600000)%24)).padStart(2,"0");
+      document.getElementById("cdM").textContent = String(Math.floor((diff/60000)%60)).padStart(2,"0");
+      document.getElementById("cdS").textContent = String(Math.floor((diff/1000)%60)).padStart(2,"0");
+    }
+
+    function renderCalendar() {
+      const grid = document.getElementById("calendarGrid"); grid.innerHTML = "";
+      for (let i=0;i<4;i++) grid.innerHTML += `<div class="h-10"></div>`;
+      for (let d=1; d<=31; d++) {
+        const ev = d===1?EVENTS[0]:(d>=2&&d<=7)?EVENTS[1]:d===8?EVENTS[2]:d===20?EVENTS[4]:d===25?EVENTS[5]:d===26?EVENTS[6]:EVENTS.find(e=>e.days.includes(d));
+        const active = ev && ev.id === state.activeEventId && ev.days.includes(d);
+        const primary = [1,2,3,4,5,6,7,8,20,25,26].includes(d);
+        grid.innerHTML += `<button type="button" onclick="state.activeEventId='${ev.id}';renderCalendar()" class="h-10 rounded-md text-xs sm:text-sm font-semibold tabular-nums transition-colors ${active?"bg-[#EA580C] text-white ring-2 ring-[#FDBA74]/60":primary?"bg-white/18 text-white hover:bg-[#EA580C]/80":"bg-[#1D4ED8]/35 text-[#DBEAFE] hover:bg-white/15"}">${d}</button>`;
+      }
+      const cur = EVENTS.find(e => e.id === state.activeEventId) || EVENTS[6];
+      document.getElementById("evDate").textContent = cur.date;
+      const box = document.getElementById("evDetailBox");
+      if (cur.id === "evote") {
+        box.innerHTML = `<div class="space-y-3 rounded-xl border border-white/15 bg-white/5 p-4 text-sm">
+          <div class="grid grid-cols-[72px_1fr] gap-2 items-baseline"><span class="text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">Agenda</span><span class="font-heading font-bold text-white">: Hari H E-Voting Pemira</span></div>
+          <div class="grid grid-cols-[72px_1fr] gap-2 items-baseline border-t border-white/10 pt-3"><span class="text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">Waktu</span><span class="font-semibold text-[#FB923C] tabular-nums">: 26 Januari 2027 | 08.00 – 14.00 WITA</span></div>
+          <div class="grid grid-cols-[72px_1fr] gap-2 items-baseline border-t border-white/10 pt-3"><span class="text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">Tempat</span><span class="font-semibold text-white">: Kampus 2 Politeknik Hasnur</span></div>
+        </div>`;
+      } else {
+        box.innerHTML = `<h3 class="font-heading text-xl font-bold text-white">${cur.title}</h3><p class="text-sm text-[#CBD5E1] mt-2 leading-relaxed">${cur.desc}</p><p class="text-xs text-[#93C5FD] mt-4 pt-4 border-t border-white/15">${cur.time} · PIC: ${cur.pic}</p>`;
+      }
+    }
+
+    function renderFaq() {
+      document.getElementById("faqList").innerHTML = FAQS.map((f,i)=>`<div class="py-4"><button type="button" onclick="document.getElementById('fq${i}').classList.toggle('hidden')" class="w-full flex justify-between items-center text-left font-heading text-sm sm:text-base font-semibold text-white hover:text-[#FB923C]"><span>${f[0]}</span><span class="text-[#FB923C] ml-4">+</span></button><p id="fq${i}" class="${i===0?"":"hidden"} mt-2.5 text-sm text-[#CBD5E1] leading-relaxed">${f[1]}</p></div>`).join("");
+    }
+
+    function rotatePillars(dir) {
+      activePillar = (activePillar + dir + 3) % 3;
+      const cards = document.querySelectorAll(".pillar-card");
+      const dots = document.querySelectorAll("#pillarDots span");
+      cards.forEach((c, idx) => {
+        c.classList.toggle("glass-card-active", idx === activePillar);
+        c.classList.toggle("glass-card-royal", idx !== activePillar);
+        c.classList.toggle("md:-mt-5", idx === activePillar);
+      });
+      dots.forEach((d, idx) => {
+        d.className = "h-[3px] flex-1 rounded-full transition-colors " + (idx === activePillar ? "bg-white" : "bg-white/30");
+      });
+    }
+
+    function inputField(role, key, label, type="text", placeholder="", ro=false) {
+      const val = state[role][key] || "";
+      const err = state.errors[key] || "";
+      return `<div><label class="block text-sm font-semibold text-[#0F172A] mb-1.5">${label} ${ro?"":'<span class="text-[#EA580C]">*</span>'}</label><input type="${type}" value="${esc(val)}" ${ro?"readonly":""} placeholder="${placeholder}" oninput="state['${role}']['${key}']=this.value;saveDraft();" class="w-full rounded-lg border ${err?"border-red-500":"border-slate-300"} ${ro?"bg-slate-50 text-slate-600":"bg-white"} px-4 py-2.5 text-sm" />${err?`<p class="mt-1 text-xs text-red-600">${err}</p>`:""}</div>`;
+    }
+
+    function renderCandidate(role, heading) {
+      const d = state[role];
+      return `<h3 class="font-heading text-xl font-bold text-[#0B1E52] mb-5">${heading}</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          ${inputField(role,"namaLengkap","1. Nama Lengkap","text","Sesuai KTM")}
+          ${inputField(role,"namaPanggilan","2. Nama Panggilan","text","Contoh: Bima")}
+          ${inputField(role,"nim","3. NIM","text","Contoh: 25406001")}
+          ${inputField(role,"programStudi","4. Program Studi","text","",true)}
+          ${inputField(role,"semesterKelas","5. Semester / Kelas","text","Semester 3 / Kelas A")}
+          ${inputField(role,"tempatTanggalLahir","6. Tempat, Tanggal Lahir","text","Banjarmasin, 12 Mei 2006")}
+          <div><span class="block text-sm font-semibold mb-1.5">7. Jenis Kelamin <span class="text-[#EA580C]">*</span></span><div class="grid grid-cols-2 gap-2">${["Laki-laki","Perempuan"].map(o=>`<label class="flex items-center gap-2 px-3 py-2.5 rounded-lg border text-sm font-semibold cursor-pointer ${d.jenisKelamin===o?"border-[#0B1E52] bg-[#EFF6FF]":"border-slate-300"}"><input type="radio" name="${role}_jk" ${d.jenisKelamin===o?"checked":""} onchange="state['${role}'].jenisKelamin='${o}';saveDraft();renderForm();" class="accent-[#0B1E52]" />${o}</label>`).join("")}</div></div>
+          <div><label class="block text-sm font-semibold mb-1.5">8. Agama <span class="text-[#EA580C]">*</span></label><select onchange="state['${role}'].agama=this.value;saveDraft();" class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm bg-white"><option value="">Pilih agama</option>${["Islam","Kristen Protestan","Katolik","Hindu","Buddha","Khonghucu"].map(a=>`<option ${d.agama===a?"selected":""}>${a}</option>`).join("")}</select></div>
+          <div class="md:col-span-2">${inputField(role,"alamatDomisili","9. Alamat Domisili","text","Alamat lengkap saat ini")}</div>
+          ${inputField(role,"noWhatsApp","10. No. WhatsApp / HP Aktif","tel","081234567890")}
+          ${inputField(role,"emailAktif","11. Email Aktif","email","nama@email.com")}
+          ${inputField(role,"ipkTerakhir","12. IPK Terakhir (min. 3.00)","number","3.45")}
+          <div class="md:col-span-2"><label class="block text-sm font-semibold mb-1.5">13. Riwayat Organisasi <span class="text-[#EA580C]">*</span></label><textarea rows="3" oninput="state['${role}'].riwayatOrganisasi=this.value;saveDraft();" class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm">${esc(d.riwayatOrganisasi)}</textarea></div>
+        </div>`;
+    }
+
+    function pickFile(slotId, file) {
+      if (!file) return;
+      const slot = DOC_SLOTS.find(s => s.id === slotId);
+      const ext = (file.name.split(".").pop() || "").toLowerCase();
+      if (!slot.exts.includes(ext)) { state.fileErrors[slotId] = "Format harus " + slot.exts.join("/").toUpperCase(); renderForm(); return; }
+      if (file.size > 5 * 1024 * 1024) { state.fileErrors[slotId] = "Ukuran maksimal 5 MB."; renderForm(); return; }
+      state.files[slotId] = file; delete state.fileErrors[slotId]; renderForm();
+    }
+
+    function renderUpload() {
+      const total = DOC_SLOTS.filter(s => Boolean(state.files[s.id])).length;
+      const reqDone = DOC_SLOTS.filter(s => s.required && Boolean(state.files[s.id])).length;
+      return `<div class="pb-4 mb-5 border-b border-slate-200 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div><p class="text-xs font-semibold uppercase tracking-widest text-[#EA580C]">Langkah 3 · Berkas Digital</p><h3 class="font-heading text-xl font-bold text-[#0B1E52] mt-1">Unggah Berkas Administrasi</h3><p class="text-xs sm:text-sm text-slate-600 mt-1">Total 11 kolom unggah (9 Wajib, 2 Opsional). Maksimal 5 MB per file.</p></div>
+          <p class="text-xs font-bold tabular-nums text-[#0B1E52]">${total}/11 Berkas · ${reqDone}/9 Wajib</p>
+        </div>
+        <div class="mb-5 rounded-xl border border-[#BFDBFE] bg-[#EFF6FF]/75 p-4 text-xs sm:text-sm text-[#0F172A]">
+          <p class="font-heading font-bold text-[#0B1E52] uppercase tracking-wider mb-2">Alur Tahapan Pendaftaran</p>
+          <ol class="space-y-2 text-slate-700 leading-relaxed">
+            <li><strong class="text-[#0B1E52]">Tahap 1 (Online):</strong> Pasangan calon mengisi formulir pendaftaran dan mengunggah seluruh berkas digital (scan PDF &amp; pasfoto digital) melalui portal web ini.</li>
+            <li><strong class="text-[#0B1E52]">Tahap 2 (Fisik):</strong> Setelah berhasil submit secara online, pasangan calon menyerahkan berkas asli fisik (Lampiran I s.d. V kertas Legal bermaterai fisik/tempel Rp10.000 pada Lampiran II &amp; III, serta Naskah Visi-Misi maks. 2 lembar) beserta lembar checklist Lampiran VI kepada Tim Administrasi Panitia KPU (Azkannisa Putri Ahmadina / Siti Najuwa).</li>
+          </ol>
+          <p class="mt-2.5 pt-2.5 border-t border-[#BFDBFE] text-xs text-[#7C2D12]"><strong class="text-[#EA580C]">Catatan penting:</strong> Pasfoto TIDAK perlu dicetak fisik, cukup diunggah dalam format digital di website ini. Tidak diperbolehkan menggunakan e-materai / materai elektronik.</p>
+        </div>
+        <div class="mb-6 rounded-lg border border-[#FED7AA] bg-[#FFF7ED] px-4 py-3 text-xs sm:text-sm text-[#7C2D12]"><strong>Info Penamaan:</strong> Format penamaan file disarankan: <strong>NamaKetua_NamaWakil_NamaBerkas</strong></div>
+        <div class="space-y-7">${DOC_GROUPS.map(g => {
+          const items = DOC_SLOTS.filter(s => s.group === g.id);
+          return `<div><div class="mb-3 pb-2 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-1"><h4 class="font-heading text-base font-bold text-[#0B1E52]">${g.title}</h4><span class="text-xs text-slate-500">${g.subtitle}</span></div><div class="grid grid-cols-1 md:grid-cols-2 gap-4">${items.map(s => { const f=state.files[s.id]; const e=state.fileErrors[s.id]; const numStr=String(s.num).padStart(2,"0"); const badge=s.required?`<span class="inline-flex px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-[#EA580C] text-white">WAJIB</span>`:`<span class="inline-flex px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-200 text-slate-700">OPSIONAL</span>`; return `<div ondragover="event.preventDefault()" ondrop="event.preventDefault();pickFile('${s.id}',event.dataTransfer.files[0])" class="rounded-xl border ${e?"border-red-400 bg-red-50/40":f?"border-[#163A8C]/40 bg-[#EFF6FF]/60":"border-slate-200 bg-slate-50"} p-4 flex flex-col justify-between gap-3"><div><div class="flex flex-wrap items-center gap-2"><span class="text-[11px] font-bold text-slate-500 tabular-nums">${numStr}</span>${badge}<span class="text-[11px] font-semibold text-slate-500">${s.extLabel}</span></div><h5 class="font-heading text-sm font-bold text-[#0F172A] mt-2 leading-snug">${s.title}</h5><p class="text-xs text-slate-600 mt-1 leading-relaxed">${s.desc}</p></div><input id="f_${s.id}" type="file" accept="${s.accept}" class="hidden" onchange="pickFile('${s.id}',this.files[0]);this.value='';" />${f?`<div class="flex justify-between items-center bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs"><span class="truncate font-semibold">${esc(f.name)} (${formatBytes(f.size)})</span><button type="button" onclick="delete state.files['${s.id}'];renderForm();" class="text-red-600 font-bold ml-2">Hapus</button></div>`:`<button type="button" onclick="document.getElementById('f_${s.id}').click()" class="w-full py-3 rounded-lg border-2 border-dashed border-slate-300 bg-white text-xs font-semibold hover:border-[#EA580C]">Klik / Tarik File (Format: ${s.extLabel} · Maks. 5 MB)</button>`}${e?`<p class="text-xs text-red-600">${esc(e)}</p>`:""}</div>`; }).join("")}</div></div>`;
+        }).join("")}</div>`;
+    }
+
+    function renderReview() {
+      const total = DOC_SLOTS.filter(s => Boolean(state.files[s.id])).length;
+      return `<h3 class="font-heading text-xl font-bold text-[#0B1E52] mb-4">Review, Pernyataan &amp; Kirim</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5"><div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-bold text-[#EA580C]">Calon Ketua Umum (Angkatan 2025)</p><p class="font-bold">${esc(state.ketua.namaLengkap)}</p><p class="text-xs text-slate-500">NIM ${esc(state.ketua.nim)} · IPK ${esc(state.ketua.ipkTerakhir)}</p></div><div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-bold text-[#EA580C]">Calon Wakil Ketua Umum (Angkatan 2026)</p><p class="font-bold">${esc(state.wakil.namaLengkap)}</p><p class="text-xs text-slate-500">NIM ${esc(state.wakil.nim)} · IPK ${esc(state.wakil.ipkTerakhir)}</p></div></div><p class="text-sm font-bold mb-4 text-[#0B1E52]">Kelengkapan berkas: ${total}/11 file siap diunggah (9 wajib + 2 opsional).</p><label class="flex items-start gap-3 p-4 rounded-xl border border-[#FED7AA] bg-[#FFF7ED] cursor-pointer text-sm"><input type="checkbox" ${state.agreed?"checked":""} onchange="state.agreed=this.checked;state.agreeError='';renderForm();" class="mt-1 accent-[#0B1E52]" /><span>Saya menyatakan seluruh data dan berkas adalah benar serta siap menyerahkan berkas fisik asli kepada Tim Administrasi (Azkannisa Putri Ahmadina atau Siti Najuwa) paling lambat 7 Januari 2027 pukul 16.00 WITA.</span></label>${state.agreeError?`<p class="mt-2 text-xs text-red-600">${state.agreeError}</p>`:""}`;
+    }
+
+    function validateCand(role) {
+      const d = state[role]; const e = {};
+      ["namaLengkap","namaPanggilan","nim","semesterKelas","tempatTanggalLahir","jenisKelamin","agama","alamatDomisili","noWhatsApp","emailAktif","riwayatOrganisasi"].forEach(k => { if (!String(d[k]||"").trim()) e[k] = "Wajib diisi."; });
+      if (d.emailAktif && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.emailAktif.trim())) e.emailAktif = "Format email tidak valid.";
+      const ipk = Number(String(d.ipkTerakhir).replace(",", "."));
+      if (!d.ipkTerakhir || Number.isNaN(ipk) || ipk < 3 || ipk > 4) e.ipkTerakhir = "IPK minimal 3.00 (maks. 4.00).";
+      state.errors = e; return Object.keys(e).length === 0;
+    }
+
+    function showBanner(msg) { const b = document.getElementById("formErrorBanner"); b.classList.toggle("hidden", !msg); b.textContent = msg; }
+    function nextStep() {
+      showBanner("");
+      if (!TEMP_SKIP_VALIDATION) {
+        if (state.step === 1 && !validateCand("ketua")) { renderForm(); showBanner("Lengkapi seluruh kolom wajib Data Calon Ketua Umum."); return; }
+        if (state.step === 2 && !validateCand("wakil")) { renderForm(); showBanner("Lengkapi seluruh kolom wajib Data Calon Wakil Ketua Umum."); return; }
+        if (state.step === 3) {
+          const miss = DOC_SLOTS.filter(s => s.required && !state.files[s.id]);
+          miss.forEach(s => state.fileErrors[s.id] = "Berkas wajib diunggah.");
+          if (miss.length) { renderForm(); showBanner("Unggah seluruh 9 berkas wajib terlebih dahulu sebelum melanjutkan."); return; }
+        }
+      }
+      state.errors = {}; state.step = Math.min(4, state.step + 1); renderForm(); document.getElementById("formulir").scrollIntoView({ behavior: "smooth" });
+    }
+    function prevStep() { showBanner(""); state.errors = {}; state.step = Math.max(1, state.step - 1); renderForm(); }
+    function toBase64(file) { return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(",")[1] || ""); r.onerror = rej; r.readAsDataURL(file); }); }
+    function buildWaUrl(receiverName, phone, regCode, totalFiles) {
+      const msg =
+        `Halo Kak ${receiverName}, kami pasangan calon PEMIRA Himpunan Mahasiswa Akuntansi Bisnis Digital Politeknik Hasnur 2027/2028:\n` +
+        `- Kode Registrasi: ${regCode}\n` +
+        `- Nama Calon Ketua Umum: ${state.ketua.namaLengkap} (NIM ${state.ketua.nim})\n` +
+        `- Nama Calon Wakil Ketua Umum: ${state.wakil.namaLengkap} (NIM ${state.wakil.nim})\n` +
+        `- Status Upload Berkas: ${totalFiles}/11 berkas digital telah diunggah\n\n` +
+        `Izin mengonfirmasi jadwal penyerahan berkas fisik asli kepada Kak ${receiverName}. Terima kasih.`;
+      return "https://wa.me/" + phone + "?text=" + encodeURIComponent(msg);
+    }
+
+    async function submitRegistration() {
+      showBanner("");
+      const missingText = [];
+      if (!String(state.ketua.namaLengkap || "").trim()) missingText.push("Nama Lengkap Calon Ketua Umum");
+      if (!String(state.ketua.nim || "").trim()) missingText.push("NIM Calon Ketua Umum");
+      if (!String(state.ketua.noWhatsApp || "").trim()) missingText.push("No. WhatsApp Calon Ketua Umum");
+      if (!String(state.wakil.namaLengkap || "").trim()) missingText.push("Nama Lengkap Calon Wakil Ketua Umum");
+      if (!String(state.wakil.nim || "").trim()) missingText.push("NIM Calon Wakil Ketua Umum");
+      if (missingText.length > 0) {
+        showBanner("Mohon lengkapi data wajib berikut sebelum mengirim: " + missingText.join(", ") + ".");
+        return;
+      }
+
+      const requiredIds = ["lampiran_1","lampiran_2","lampiran_3","lampiran_4","lampiran_5","visi_misi","pasfoto_ketua","pasfoto_wakil","foto_berpasangan"];
+      const missFiles = requiredIds.filter(id => !state.files[id]);
+      if (missFiles.length > 0) {
+        missFiles.forEach(id => state.fileErrors[id] = "Berkas wajib diunggah.");
+        state.step = 3;
+        renderForm();
+        showBanner("Mohon unggah seluruh 9 berkas wajib (Lampiran I s.d. V, Naskah Visi-Misi, Pasfoto Ketua, Pasfoto Wakil, dan Foto Berpasangan) sebelum mengirim.");
+        document.getElementById("formulir").scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+
+      if (!state.agreed && !TEMP_SKIP_VALIDATION) { state.agreeError = "Wajib mencentang pernyataan terlebih dahulu."; renderForm(); return; }
+      document.getElementById("loadingBox").classList.remove("hidden");
+      document.getElementById("btnSubmit").disabled = true;
+      try {
+        async function encodeSlot(id) {
+          const f = state.files[id];
+          if (!f) return null;
+          return { fileName: f.name, mimeType: f.type || "application/octet-stream", data: await toBase64(f) };
+        }
+        const payload = {
+          namaKetua: String(state.ketua.namaLengkap || "").trim(),
+          nimKetua: String(state.ketua.nim || "").trim(),
+          namaWakil: String(state.wakil.namaLengkap || "").trim(),
+          nimWakil: String(state.wakil.nim || "").trim(),
+          noWa: String(state.ketua.noWhatsApp || "").trim(),
+          lampiran1: await encodeSlot("lampiran_1"),
+          lampiran2: await encodeSlot("lampiran_2"),
+          lampiran3: await encodeSlot("lampiran_3"),
+          lampiran4: await encodeSlot("lampiran_4"),
+          lampiran5: await encodeSlot("lampiran_5"),
+          visiMisi: await encodeSlot("visi_misi"),
+          fotoKetua: await encodeSlot("pasfoto_ketua"),
+          fotoWakil: await encodeSlot("pasfoto_wakil"),
+          fotoBerdua: await encodeSlot("foto_berpasangan"),
+          ktm: await encodeSlot("ktm_aktif"),
+          sertifikat: await encodeSlot("sertifikat_org")
+        };
+        const res = await fetch(SCRIPT_URL, { method: "POST", body: JSON.stringify(payload) });
+        const rawText = await res.text();
+        let json = {};
+        try { json = rawText ? JSON.parse(rawText) : {}; }
+        catch (e) { throw new Error("Respons server Google Apps Script bukan JSON valid."); }
+        if (!res.ok || json.status === "error" || json.success === false || json.result === "error" || json.error) {
+          throw new Error(json.message || json.error || "Gagal menyimpan data.");
+        }
+        const totalFiles = DOC_SLOTS.filter(s => Boolean(state.files[s.id])).length;
+        const regCode = json.regCode || json.kodeRegistrasi || "PEMIRA-2027-001";
+        const driveUrl = json.folderUrl || json.driveUrl || json.folderLink || json.url || "";
+        localStorage.removeItem(DRAFT_KEY);
+        document.getElementById("portalView").classList.add("hidden");
+        document.getElementById("receiptView").classList.remove("hidden");
+        document.getElementById("rRegCode").textContent = regCode;
+        document.getElementById("rTime").textContent = new Date(json.submittedAt || Date.now()).toLocaleString("id-ID", { timeZone: "Asia/Makassar" }) + " WITA";
+        document.getElementById("rPair").textContent = state.ketua.namaLengkap + " & " + state.wakil.namaLengkap;
+        document.getElementById("rFiles").textContent = `Berkas Digital Terunggah: ${totalFiles} / 11 berkas persyaratan`;
+        if (driveUrl) {
+          document.getElementById("rDriveLink").href = driveUrl;
+          document.getElementById("rDriveBox").classList.remove("hidden");
+        }
+        document.getElementById("rWaAzkannisa").href = buildWaUrl("Azkannisa Putri Ahmadina", WA_AZKANNISA, regCode, totalFiles);
+        document.getElementById("rWaNajuwa").href = buildWaUrl("Siti Najuwa", WA_NAJUWA, regCode, totalFiles);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } catch (err) {
+        showBanner("Gagal mengirim: " + err.message + " Pastikan URL Web App Google Apps Script sudah benar dan disetel ke Anyone.");
+      } finally {
+        document.getElementById("loadingBox").classList.add("hidden");
+        document.getElementById("btnSubmit").disabled = false;
+      }
+    }
+
+    function renderForm() {
+      document.getElementById("stepLabel").textContent = `Langkah ${state.step} dari 4 · ${STEP_NAMES[state.step - 1]}`;
+      document.getElementById("progressBar").style.width = (state.step * 25) + "%";
+      document.getElementById("stepTabs").innerHTML = STEP_NAMES.map((n, i) => `<button type="button" onclick="if(TEMP_SKIP_VALIDATION||${i+1}<state.step){state.errors={};state.step=${i+1};renderForm();}" class="rounded-lg border px-2 py-2 text-center text-xs font-bold ${state.step===i+1?"border-[#EA580C] bg-[#FFF7ED] text-[#EA580C]":state.step>i+1?"border-[#163A8C]/35 bg-[#EFF6FF] text-[#0B1E52] cursor-pointer":TEMP_SKIP_VALIDATION?"border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer":"border-slate-200 text-slate-500 cursor-default"}">${i+1}. <span class="hidden sm:inline">${n}</span></button>`).join("");
+      const c = document.getElementById("stepContent");
+      if (state.step === 1) c.innerHTML = renderCandidate("ketua", "Data Calon Ketua Umum (Angkatan 2025)");
+      else if (state.step === 2) c.innerHTML = renderCandidate("wakil", "Data Calon Wakil Ketua Umum (Angkatan 2026)");
+      else if (state.step === 3) c.innerHTML = renderUpload();
+      else c.innerHTML = renderReview();
+      document.getElementById("btnPrev").style.visibility = state.step === 1 ? "hidden" : "visible";
+      document.getElementById("btnNext").classList.toggle("hidden", state.step === 4);
+      document.getElementById("btnSubmit").classList.toggle("hidden", state.step !== 4);
+    }
+
+    function initTiltCards() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || window.matchMedia("(pointer: coarse)").matches) return;
+      document.querySelectorAll(".tilt-card").forEach(card => {
+        let rafId = null;
+        card.addEventListener("mousemove", e => {
+          const r = card.getBoundingClientRect();
+          const ry = ((e.clientX - r.left) / r.width - 0.5) * 14;
+          const rx = (0.5 - (e.clientY - r.top) / r.height) * 14;
+          if (rafId) cancelAnimationFrame(rafId);
+          rafId = requestAnimationFrame(() => { card.style.transition = "transform 0.14s ease-out"; card.style.transform = `perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) scale3d(1.015,1.015,1.015)`; });
+        });
+        card.addEventListener("mouseleave", () => { if (rafId) cancelAnimationFrame(rafId); card.style.transition = "transform 0.4s ease-out"; card.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg)"; });
+      });
+    }
+
+    function initHeroParallax() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const b = document.getElementById("heroLayerBack"), m = document.getElementById("heroLayerMid"), f = document.getElementById("heroLayerFront");
+      const nav = document.getElementById("topNav");
+      let tick = false;
+      function update() {
+        const y = window.scrollY || 0;
+        if (nav) nav.classList.toggle("bg-[#0B1E52]/85", y > 40);
+        if (nav) nav.classList.toggle("backdrop-blur-md", y > 40);
+        if (y <= 900) {
+          if (b) b.style.transform = `translate3d(0, ${(y*0.18).toFixed(1)}px, 0)`;
+          if (m) m.style.transform = `translate3d(0, ${(y*0.08).toFixed(1)}px, 0)`;
+          if (f) f.style.transform = `translate3d(0, ${(y*-0.07).toFixed(1)}px, 0)`;
+        }
+        tick = false;
+      }
+      window.addEventListener("scroll", () => { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });
+      update();
+    }
+
+    updateCountdown(); setInterval(updateCountdown, 1000);
+    renderCalendar(); renderFaq(); loadDraft(); renderForm();
+    initTiltCards(); initHeroParallax();
+    if (window.lucide) lucide.createIcons();
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-visible"); obs.unobserve(e.target); } }), { threshold: 0.1 });
+    document.querySelectorAll(".reveal-section").forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>

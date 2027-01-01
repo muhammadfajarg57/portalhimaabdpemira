@@ -1,0 +1,8 @@
+{
+  "name": "Remix Portal Pendaftaran PEMIRA HIMA ABD 2026/2027",
+  "description": "Portal Pendaftaran Calon Ketua Umum \u0026 Wakil Ketua Umum PEMIRA HIMA Akuntansi Bisnis Digital Politeknik Hasnur Periode 2026/2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
